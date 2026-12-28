@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1D4EFF">
-<title>3초 오염도 진단 &amp; 예상 견적 | 에어클린 숨</title>
-<meta name="description" content="기기와 마지막 청소 시기, 증상만 고르면 에어컨·세탁기·건조기 오염도와 세척 시급도, 수도권 평균 참고 견적을 바로 확인할 수 있습니다. 에어클린 숨 완전 분해 세척.">
-<meta name="keywords" content="에어컨 오염도, 에어컨 청소 견적, 세탁기 분해 세척 견적, 건조기 청소, 에어컨 청소비용, 에어클린 숨">
+<meta name="theme-color" content="#1F4DFF">
+<title>3초 오염도 진단 &amp; 예상 견적 | 리본클린시스템</title>
+<meta name="description" content="기기와 마지막 청소 시기, 증상만 고르면 에어컨·세탁기·건조기 오염도와 세척 시급도, 수도권 평균 참고 견적을 바로 확인할 수 있습니다. 리본클린시스템(REBORN CLEAN SYSTEM) 완전 분해 세척.">
+<meta name="keywords" content="에어컨 오염도, 에어컨 청소 견적, 세탁기 분해 세척 견적, 건조기 청소, 에어컨 청소비용, 리본클린시스템, REBORN CLEAN SYSTEM">
 <meta property="og:type" content="website">
-<meta property="og:title" content="3초 오염도 진단 &amp; 예상 견적 | 에어클린 숨">
+<meta property="og:title" content="3초 오염도 진단 &amp; 예상 견적 | 리본클린시스템">
 <meta property="og:description" content="기기·청소 시기·증상만 고르면 오염도와 참고 견적이 바로 나옵니다. 경기 북부·서울 전역 출장.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://aircleansoom.github.io/check.html">
-<meta property="og:site_name" content="에어클린 숨">
+<meta property="og:site_name" content="리본클린시스템">
 <meta property="og:image" content="https://aircleansoom.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="에어클린 숨 (SOOM) — 에어컨·세탁기 완전 분해 세척">
+<meta property="og:image:alt" content="리본클린시스템 (REBORN CLEAN SYSTEM) — 에어컨·세탁기 완전 분해 세척">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aircleansoom.github.io/check.html">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -28,7 +28,7 @@
     --royal:#0B1B5E;
     --royal-2:#1234BD;
     --royal-3:#1D44E0;
-    --cobalt:#1D4EFF;
+    --cobalt:#1F4DFF;
     --cobalt-light:#A9C3FF;
     --cobalt-deep:#1236C9;
     --cobalt-soft:#EAF0FF;
@@ -82,9 +82,12 @@
     width:40px;height:40px;border-radius:10px;flex-shrink:0;overflow:hidden;
     background:var(--cobalt);
     display:grid;place-items:center;
-    box-shadow:0 0 0 1px rgba(29,78,255,.22), 0 3px 10px rgba(11,26,94,.18);
+    box-shadow:0 0 0 1px rgba(31,77,255,.22), 0 3px 10px rgba(11,26,94,.18);
   }
   .brand-mark img{width:100%;height:100%;object-fit:cover;display:block}
+  .brand-mark--wordmark{width:128px;height:40px;padding:0;border-radius:10px}
+  .brand-mark--wordmark img{width:100%;height:100%;object-fit:contain}
+  .brand-mark--symbol{display:none}
   .brand-text b{display:block;font-size:16px;font-weight:800;color:var(--royal);letter-spacing:-.03em;line-height:1.15}
   .brand-text span{display:block;font-size:11px;color:var(--muted);line-height:1.2;margin-top:2px;letter-spacing:-.01em}
   .top-actions{display:flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
@@ -310,6 +313,7 @@
   .foot-inner{max-width:var(--maxw);margin-inline:auto;padding:0 16px}
   .foot-brand{display:flex;align-items:center;gap:11px}
   .foot-brand .brand-mark{width:38px;height:38px;border-radius:10px;box-shadow:0 0 0 1px rgba(169,195,255,.35), 0 2px 10px rgba(0,0,0,.3)}
+  .foot-brand .brand-mark--wordmark{width:122px;height:38px;padding:0}
   .foot-brand b{display:block;color:#fff;font-size:15px;font-weight:800;letter-spacing:-.03em}
   .foot-brand span{display:block;font-size:11.5px;margin-top:3px;line-height:1.5}
   .foot-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
@@ -317,6 +321,10 @@
   .foot-links a:hover{color:var(--cobalt-light)}
   .foot-copy{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);font-size:11px;color:#6E82A0}
 
+  @media (max-width:520px){
+    .brand > .brand-mark--wordmark{display:none}
+    .brand > .brand-mark--symbol{display:grid}
+  }
   @media (max-width:360px){
     .opts--device{grid-template-columns:1fr}
     .brand-text span{display:none}
@@ -346,10 +354,11 @@
 <body>
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="./" aria-label="에어클린 숨 홈">
-      <span class="brand-mark"><img src="logo-soom-cobalt.png" width="512" height="512" alt="에어클린 숨 (SOOM) 로고"></span>
+    <a class="brand" href="./" aria-label="리본클린시스템 홈">
+      <span class="brand-mark brand-mark--wordmark"><img src="logo-reborn-wordmark-compact.png" width="742" height="232" alt="리본클린시스템 (REBORN CLEAN SYSTEM) 로고"></span>
+      <span class="brand-mark brand-mark--symbol"><img src="logo-reborn-symbol.png" width="512" height="512" alt="리본클린시스템 (REBORN CLEAN SYSTEM) 로고"></span>
       <span class="brand-text">
-        <b>에어클린 숨</b>
+        <b>리본클린시스템</b>
         <span>3초 오염도 진단</span>
       </span>
     </a>
@@ -630,10 +639,10 @@
 <footer class="foot">
   <div class="foot-inner">
     <div class="foot-brand">
-      <span class="brand-mark"><img src="logo-soom-cobalt.png" width="512" height="512" alt="에어클린 숨 (SOOM) 로고"></span>
+      <span class="brand-mark brand-mark--wordmark"><img src="logo-reborn-wordmark-compact.png" width="742" height="232" alt="리본클린시스템 (REBORN CLEAN SYSTEM) 로고"></span>
       <span>
-        <b>에어클린 숨</b>
-        <span>에어컨 · 세탁기 완전 분해 세척<br>경기 북부 전역 · 서울 전역 출장</span>
+        <b>리본클린시스템</b>
+        <span>REBORN CLEAN SYSTEM<br>에어컨 · 세탁기 완전 분해 세척<br>경기 북부 전역 · 서울 전역 출장</span>
       </span>
     </div>
     <div class="foot-links">
@@ -642,7 +651,7 @@
       <a href="https://open.kakao.com/o/sGYXnoxh" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅</a>
       <a href="https://blog.naver.com/aircleansoom" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
     </div>
-    <p class="foot-copy">© 2026 에어클린 숨. All rights reserved.</p>
+    <p class="foot-copy">© 2026 리본클린시스템. All rights reserved.</p>
   </div>
 </footer>
 
@@ -878,7 +887,7 @@
     /* share text */
     var symNames = state.symptoms.map(function (k) { return SYMPTOMS[k].name; });
     lastText =
-      '[에어클린 숨] 3초 오염도 진단 결과\n' +
+      '[리본클린시스템] 3초 오염도 진단 결과\n' +
       '· 기기: ' + dev.name + '\n' +
       '· 마지막 분해 세척: ' + age.short + '\n' +
       '· 증상: ' + (symNames.length ? symNames.join(', ') : '특별한 증상 없음') + '\n' +
@@ -943,7 +952,7 @@
     if (!lastText) return;
     if (navigator.share) {
       navigator.share({
-        title: '에어클린 숨 · 3초 오염도 진단 결과',
+        title: '리본클린시스템 · 3초 오염도 진단 결과',
         text: lastText,
         url: 'https://aircleansoom.github.io/check.html'
       }).then(function () {
@@ -959,7 +968,7 @@
 
   /* footer year */
   var copyEl = $('.foot-copy');
-  if (copyEl) copyEl.textContent = '© ' + new Date().getFullYear() + ' 에어클린 숨. All rights reserved.';
+  if (copyEl) copyEl.textContent = '© ' + new Date().getFullYear() + ' 리본클린시스템. All rights reserved.';
 })();
 </script>
 </body>
