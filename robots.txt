@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aircleansoom.github.io/sitemap.xml
+Sitemap: https://reborncleansystem.github.io/sitemap.xml
